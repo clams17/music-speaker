@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "limits": "c",
+        "time.h": "c",
+        "typeinfo": "c",
+        "types.h": "c",
+        "stdlib.h": "c",
+        "unistd.h": "c",
+        "string.h": "c",
+        "alsa.h": "c",
+        "signal.h": "c"
+    }
+}
